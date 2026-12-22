@@ -1,0 +1,13 @@
+product_id,product_name,category,list_price
+P01,Notebook A5,Stationery,60
+P02,Gel Pen Pack,Stationery,120
+P03,Desk Organiser,Stationery,450
+P04,Office Chair,Furniture,6500
+P05,Study Table,Furniture,8200
+P06,Bookshelf,Furniture,4800
+P07,Wireless Mouse,Electronics,799
+P08,Keyboard,Electronics,1299
+P09,USB Hub,Electronics,999
+P10,Webcam,Electronics,2499
+P11,Table Lamp,Home,1150
+P12,Wall Clock,Home,850

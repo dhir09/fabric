@@ -1,0 +1,29 @@
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# Python and notebooks
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+
+# Local Spark
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Power BI local files
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# System and Office
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+
+# Trainer-only files
+solutions/

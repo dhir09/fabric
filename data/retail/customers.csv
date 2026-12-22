@@ -1,0 +1,61 @@
+customer_id,customer_name,city,segment
+C001,Customer 001,Surat,Consumer
+C002,Customer 002,Rajkot,Small Business
+C003,Customer 003,Surat,Small Business
+C004,Customer 004,Mumbai,Corporate
+C005,Customer 005,Ahmedabad,Small Business
+C006,Customer 006,Mumbai,Consumer
+C007,Customer 007,Mumbai,Consumer
+C008,Customer 008,Surat,Corporate
+C009,Customer 009,Pune,Corporate
+C010,Customer 010,Surat,Small Business
+C011,Customer 011,Mumbai,Corporate
+C012,Customer 012,Vadodara,Small Business
+C013,Customer 013,Vadodara,Small Business
+C014,Customer 014,Rajkot,Consumer
+C015,Customer 015,Ahmedabad,Small Business
+C016,Customer 016,Ahmedabad,Consumer
+C017,Customer 017,Vadodara,Small Business
+C018,Customer 018,Rajkot,Small Business
+C019,Customer 019,Pune,Small Business
+C020,Customer 020,Ahmedabad,Corporate
+C021,Customer 021,Ahmedabad,Corporate
+C022,Customer 022,Pune,Small Business
+C023,Customer 023,Ahmedabad,Consumer
+C024,Customer 024,Mumbai,Corporate
+C025,Customer 025,Ahmedabad,Corporate
+C026,Customer 026,Ahmedabad,Small Business
+C027,Customer 027,Rajkot,Corporate
+C028,Customer 028,Pune,Consumer
+C029,Customer 029,Vadodara,Small Business
+C030,Customer 030,Vadodara,Corporate
+C031,Customer 031,Mumbai,Consumer
+C032,Customer 032,Pune,Corporate
+C033,Customer 033,Pune,Corporate
+C034,Customer 034,Rajkot,Consumer
+C035,Customer 035,Surat,Small Business
+C036,Customer 036,Mumbai,Small Business
+C037,Customer 037,Rajkot,Consumer
+C038,Customer 038,Mumbai,Consumer
+C039,Customer 039,Rajkot,Corporate
+C040,Customer 040,Ahmedabad,Corporate
+C041,Customer 041,Rajkot,Consumer
+C042,Customer 042,Mumbai,Consumer
+C043,Customer 043,Rajkot,Small Business
+C044,Customer 044,Vadodara,Small Business
+C045,Customer 045,Surat,Small Business
+C046,Customer 046,Surat,Small Business
+C047,Customer 047,Pune,Consumer
+C048,Customer 048,Pune,Small Business
+C049,Customer 049,Ahmedabad,Small Business
+C050,Customer 050,Ahmedabad,Corporate
+C051,Customer 051,Surat,Corporate
+C052,Customer 052,Rajkot,Corporate
+C053,Customer 053,Surat,Consumer
+C054,Customer 054,Rajkot,Corporate
+C055,Customer 055,Pune,Consumer
+C056,Customer 056,Ahmedabad,Corporate
+C057,Customer 057,Mumbai,Corporate
+C058,Customer 058,Ahmedabad,Small Business
+C059,Customer 059,Ahmedabad,Small Business
+C060,Customer 060,Pune,Consumer
